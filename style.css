@@ -1,0 +1,80 @@
+ @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=BBH+Bartle&family=BBH+Bogle&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Michroma&family=Oswald:wght@200..700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Righteous&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+80s+Fade&family=Sekuya&display=swap');
+ .navbar {
+    background: linear-gradient(90deg, #000000, #141414);
+  }
+  .nav-link {
+    color: #ddd !important;
+    font-weight: 500;
+    position: relative;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #0d6efd;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+  }
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    width: 100%;
+  }
+  .navbar-brand span {
+    letter-spacing: 1.5px;
+  }
+  .footer-dark {
+  background: linear-gradient(180deg, #000000, #141414);
+  color: #ccc;
+}
+.footer-title {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.footer-links li {
+  margin-bottom: 8px;
+}
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.footer-links a:hover {
+  color: #0d6efd;
+  padding-left: 5px;
+}
+.social-icons a {
+  color: #bbb;
+  font-size: 1.3rem;
+  margin-right: 12px;
+  transition: 0.3s;
+}
+.social-icons a:hover {
+  color: #0d6efd;
+  transform: translateY(-3px);
+}
+.footer-bottom {
+  border-top: 1px solid #222;
+  color: #888;
+  font-size: 0.9rem;
+}
+.footer-bottom span {
+  color: #fff;
+  font-weight: 600;
+}
+.name{
+  font-family: "Righteous", sans-serif;
+}
+.logo{
+      font-family: "Permanent Marker", cursive;
+}
+.main{
+      font-family: "BBH Bartle", sans-serif;
+}
